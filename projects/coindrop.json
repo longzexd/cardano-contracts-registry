@@ -1,0 +1,16 @@
+{
+  "projectName": "CoinDrop",
+  "labelPrefix": "CoinDrop",
+  "category": "TOKEN",
+  "description": "Cardano social reward and red packet protocol with on-chain claim and refund.",
+  "contracts": [
+    {
+      "name": "CoinDrop Lock Contract",
+      "version": 1,
+      "language": "PLUTUS",
+      "languageVersion": 3,
+      "scriptHash": "ed4bc52de682f24565420bf01dae71da5caf85c4ab64286acbc5a70c",
+      "description": "Lock, claim and timeout refund validator."
+    }
+  ]
+}
